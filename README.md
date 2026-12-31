@@ -13,3 +13,5 @@ I build fast, full-stack web apps with **Next.js, TypeScript, Supabase, and Verc
 
 ### Connect
 * **Live App:** [sachopick.vercel.app](https://sachopick.vercel.app)
+* **Portfolio:** [my-portfolio-rosy-theta-36.vercel.app](https://my-portfolio-rosy-theta-36.vercel.app)
+* **Email:** [ayuznep@gmail.com](mailto:ayuznep@gmail.com)
